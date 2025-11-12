@@ -2,11 +2,14 @@
 
 Launcher version `0.3.5` and above uses the [experimental Tauri bundler](https://github.com/tauri-apps/tauri/pull/12491) and is compatible with most Linux distributions. It has been extensively tested on:
 
-- **Ubuntu 25.04 (Plucky Puffin)** - Primary testing platform
-- **Linux Mint** - Community verified
-- **Arch Linux** - Community verified
-- **Fedora** - Community verified
-- Other major distributions - Generally compatible
+| Distribution | Status |
+|-------------|---------|
+| Ubuntu 25.04 | ✅ Primary testing platform |
+| Linux Mint | ✔️ Community verified |
+| Arch Linux | ✔️ Community verified |
+| Fedora | ✔️ Community verified |
+| SteamOS/Steam Deck | ✔️ Community verified |
+| Other major distributions | ⚠️ Generally compatible |
 
 <br>
 
