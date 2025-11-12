@@ -15,7 +15,7 @@ Launcher version `0.3.5` and above uses the [experimental Tauri bundler](https:/
 
 ## Troubleshooting
 
-### Invisible or Blank Window
+### 1) Invisible or Blank Window
 
 **Symptom:** The launcher starts but displays only a blank/invisible window, or the window appears but shows no content.
 
