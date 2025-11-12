@@ -1,7 +1,3 @@
-# 🐧 Linux Launcher Troubleshooting
-
-<br>
-
 ## Compatibility
 
 Launcher version `0.3.5` and above uses the [experimental Tauri bundler](https://github.com/tauri-apps/tauri/pull/12491) and is compatible with most Linux distributions. It has been extensively tested on:
